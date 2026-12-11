@@ -1,0 +1,9 @@
+# Synthetic Stack Trace & .env Fixture (Safe Test Tokens Only)
+2026-12-11T09:14:22Z [ERROR] BillingWebhookWorker failed on host 10.42.18.91 (loopback 127.0.0.1 ok)
+DATABASE_URL=postgresql://billing_svc:SyntheticTestPass_991@10.42.18.99:5432/ledger_prod
+INTERNAL_CLIENT_SECRET="synthetic_env_secret_value_for_local_cli_test"
+Customer: billing.admin@example-enterprise.org / +1 (415) 555-0192
+Settlement IBAN: DE89 3704 0044 0532 0130 00
+Failed Card (Luhn-valid synthetic test vector): 4532-0151-1283-0366
+Internal Trace Order ID (Non-Luhn — must NOT be scrubbed): 4532-0151-1283-0367
+Bearer: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0LXVzZXItMDEifQ.syntheticSignatureForLocalTest01
