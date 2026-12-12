@@ -10,6 +10,23 @@ Sanitize production stack traces, `.env` configs, database connection URIs, and 
 
 ---
 
+
+## Instant Zero-Install Execution (`npx` · `uvx` · `pip` — Zero Dependencies)
+
+Run directly from GitHub without cloning or installing any third-party packages:
+
+```bash
+# Node.js 18+ (Zero-install one-liner via npx)
+npx --yes github:ballostark-wq/local-pii-env-log-scrubber --selftest
+
+# Python 3.9+ (Install CLI globally via pipx / uv / pip directly from Git)
+pip install git+https://github.com/ballostark-wq/local-pii-env-log-scrubber.git
+pii-scrub --selftest
+```
+
+> **Need a Zero-Install Browser GUI, Chrome Extension, or Hosted REST API for Non-CLI Teammates?**
+> Companion Pro Edition: **[https://safeshare-mask-pro.pages.dev](https://safeshare-mask-pro.pages.dev)** — *Official MV3 Chrome Extension (Live Zoom/Meet Screen-Share Blur, DOM Redact & Demo Dummy Mode) + SOC2 Scrubbing Receipt Studio ($15 Lifetime)*. (This CLI repository itself remains 100% free, offline, and MIT-licensed forever.)
+
 ## 3-Second Quickstart (Terminal Pipe Ready)
 
 ```bash

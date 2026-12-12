@@ -1,7 +1,7 @@
 {
   "name": "local-pii-env-log-scrubber",
-  "version": "1.0.0",
-  "description": "100% offline, zero-dependency MIT CLI & library (Python 3 + Node.js) to scrub API keys (sk_live, ghp_, AKIA, JWT), .env secrets, Luhn cards, Mod-97 IBANs, emails, and IPs from logs before LLM prompts.",
+  "version": "1.1.0",
+  "description": "100% local zero-dependency CLI & library to scrub API keys, JWTs, .env secrets, Luhn-checked payment cards, IBANs & PII from logs before LLM prompts.",
   "type": "module",
   "bin": {
     "pii-scrub": "./bin/pii-scrub.mjs"
@@ -13,18 +13,21 @@
     "pii-redaction",
     "secret-scanner",
     "log-scrubber",
-    "dotenv",
-    "llm-security",
-    "prompt-privacy",
-    "luhn-validation",
-    "iban-validator",
+    "llm-privacy",
     "gdpr",
-    "zero-dependencies"
+    "soc2",
+    "luhn",
+    "iban",
+    "redact",
+    "cli"
   ],
-  "homepage": "https://safeshare-mask-pro.pages.dev",
+  "homepage": "https://github.com/ballostark-wq/local-pii-env-log-scrubber#readme",
   "repository": {
     "type": "git",
     "url": "https://github.com/ballostark-wq/local-pii-env-log-scrubber.git"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
 }
